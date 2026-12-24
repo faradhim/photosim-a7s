@@ -2,7 +2,7 @@
 
 PhotoSim is a camera app for the original Sony a7S (ILCE-7S). You wind through a strip of film canisters, press Center, and the camera shoots with that film's look, both in live view and in your JPEGs.
 
-> **Beta, looking for testers.** PhotoSim is unofficial software that runs with full system (root) access on your camera. It has only been used on one a7S, on firmware 3.20. Read [Before you install](#before-you-install) first. You use it at your own risk.
+> **Beta, looking for testers.** PhotoSim is unofficial software that runs with full system (root) access on your camera. Version 0.74 works on the one a7S it has been tested on, on firmware 3.20. Read [Before you install](#before-you-install) first. You use it at your own risk.
 
 | Tri-Pan 400 | Portrait 400 |
 | --- | --- |
@@ -25,6 +25,19 @@ PhotoSim is a camera app for the original Sony a7S (ILCE-7S). You wind through a
 | Stock | The camera's own color, with no look applied | |
 
 The looks are modeled on film manufacturers' published data sheets. They set the camera's tone curve and color matrix, so they are approximations, not exact copies of a film.
+
+## PhotoSim for two cameras
+
+PhotoSim comes in two versions, for two different camera systems:
+
+| Version | Camera | How it runs |
+| --- | --- | --- |
+| [PhotoSim for the Sony a7S](https://github.com/faradhim/photosim-a7s) | Sony a7S (ILCE-7S) | An app installed on the camera |
+| [PhotoSim for the Canon EOS 6D](https://github.com/faradhim/photosim-6d) | Canon EOS 6D | A Magic Lantern module on the memory card |
+
+The main components are the same: the four films plus Stock, the film strip screen, the loading animation and the sample photo. The part that applies each look is different, because each camera handles color in its own way. The same film can therefore look a little different on each camera.
+
+The files are not interchangeable. This page is for the **Sony a7S**. If you have the Canon EOS 6D, go to [its own page](https://github.com/faradhim/photosim-6d).
 
 ## Download and install
 
@@ -49,8 +62,6 @@ The looks are modeled on film manufacturers' published data sheets. They set the
 
 ## Known issues
 
-- In versions before 0.72, the sample photo in the app showed color bands in the sky. Since 0.73 it has a new photo made for the camera's screen, which has not yet been confirmed on a camera.
-- Version 0.74 has a new screen and loading animation. They have only run in a simulator so far, so winding may look less smooth on the camera.
 - The camera's own MENU button may need two presses after you load a film. The first press can simply close PhotoSim.
 - Once PhotoSim is closed, the look stays on only until the camera next sleeps. Open the app and load the film again.
 
