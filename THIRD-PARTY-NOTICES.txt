@@ -168,9 +168,7 @@ ColorChecker spectra used to model the films.
 ----------------------------------------------------------------------
 
 Film looks are modeled on film manufacturers' published technical data sheets.
-Sample photo in the viewfinder (temple tower above a lake): "china.jpg" by danielbuechele on Flickr
-(https://www.flickr.com/photos/danielbuechele/6061409035), licensed under Creative Commons Attribution 2.0
-(https://creativecommons.org/licenses/by/2.0/). Obtained from the scikit-learn sample images. Changes: cropped,
-resized, and re-coloured with grain to preview each film look.
+Sample photo in the viewfinder (stone monument above autumn trees): photo by DRJs Photography.
+Changes: resized, re-coloured to preview each film look, and reduced to the colours the camera screen can show.
 
 DRJS PhotoSim is not affiliated with or endorsed by Sony or by any film manufacturer.

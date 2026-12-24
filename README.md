@@ -49,7 +49,8 @@ The looks are modeled on film manufacturers' published data sheets. They set the
 
 ## Known issues
 
-- In versions before 0.72, the sample photo in the app showed color bands in the sky. Version 0.72 has a reworked photo that has not yet been confirmed on a camera.
+- In versions before 0.72, the sample photo in the app showed color bands in the sky. Since 0.73 it has a new photo made for the camera's screen, which has not yet been confirmed on a camera.
+- Version 0.74 has a new screen and loading animation. They have only run in a simulator so far, so winding may look less smooth on the camera.
 - The camera's own MENU button may need two presses after you load a film. The first press can simply close PhotoSim.
 - Once PhotoSim is closed, the look stays on only until the camera next sleeps. Open the app and load the film again.
 
@@ -65,6 +66,6 @@ The source code is not published here at the moment.
 
 PhotoSim was built with the help of an AI assistant. It builds on work by voxivoid, ivica00 and ma1co, whose projects are listed with their licenses in [THIRD-PARTY-NOTICES.txt](THIRD-PARTY-NOTICES.txt).
 
-Sample photo in the screenshots and the app: ["china.jpg"](https://www.flickr.com/photos/danielbuechele/6061409035) by danielbuechele, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), cropped, resized and re-colored.
+Sample photo in the screenshots and the app: photo by DRJs Photography, resized and re-colored to preview each look.
 
 PhotoSim is not affiliated with or endorsed by Sony or any film manufacturer. Sony is a trademark of its owner and is used here only to say which camera the app is for.
